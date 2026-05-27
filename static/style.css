@@ -1,0 +1,6 @@
+/* Additional auxiliary styles – not strictly needed because inline styles cover everything,
+   but included for the static/ directory to exist. */
+body {
+    font-family: 'Space Grotesk', sans-serif;
+}
+/* recheck this */
